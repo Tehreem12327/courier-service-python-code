@@ -1,3 +1,12 @@
+Courier Service Charges
+
+A courier company charges:
+
+Rs. 200 for parcels up to 5 kg
+Rs. 40 per additional kg
+
+Calculate the total delivery cost and determine whether the parcel qualifies for standard pricing.
+
 print("Welcome to POSTEX")
 print("[1] additional kg Rs.40")
 weight = int(input("Enter the parcel weight(kg)"))
